@@ -1,0 +1,253 @@
+{
+  "site": {
+    "name": "LiteraryHaven",
+    "nameArabic": "المأوى الأدبي"
+  },
+  "navigation": {
+    "home": "Home",
+    "categories": "Categories",
+    "newReleases": "New Releases",
+    "bestsellers": "Bestsellers",
+    "specialOffers": "Special Offers",
+    "contact": "Contact"
+  },
+  "search": {
+    "placeholder": "Search for books, authors..."
+  },
+  "hero": {
+    "title": "Discover New Worlds Between Pages",
+    "subtitle": "Explore our vast collection of books from classics to contemporary bestsellers",
+    "browseButton": "Browse Collection",
+    "categoriesButton": "View Categories"
+  },
+  "categories": {
+    "title": "Browse By Categories",
+    "more": "More",
+    "books": "books"
+  },
+  "featured": {
+    "title": "Featured Books"
+  },
+  "store": {
+    "title": "Visit Our Stores",
+    "description": "Experience the magic of our physical bookstores where you can browse, read, and discover new favorites. Our knowledgeable staff is always ready to help you find your next great read.",
+    "downtown": {
+      "name": "Downtown Location",
+      "address": "123 Literary Lane, Bookville",
+      "hours": "Open: 9am - 9pm Daily"
+    },
+    "mall": {
+      "name": "Westside Mall",
+      "address": "456 Reader's Corner, Westside Mall",
+      "hours": "Open: 10am - 10pm Daily"
+    }
+  },
+  "newArrivals": {
+    "title": "New Arrivals"
+  },
+  "specialOffer": {
+    "title": "Summer Reading Bundle",
+    "subtitle": "Get 3 bestsellers for the price of 2",
+    "discount": "SAVE 30%",
+    "includes": "Bundle Includes:",
+    "viewBundle": "View Bundle Details",
+    "buyNow": "Buy Now"
+  },
+  "testimonials": {
+    "title": "What Readers Say"
+  },
+  "newsletter": {
+    "title": "Join Our Literary Community",
+    "subtitle": "Subscribe to our newsletter and be the first to know about new releases, author events, and exclusive offers.",
+    "placeholder": "Your email address",
+    "button": "Subscribe"
+  },
+  "footer": {
+    "description": "Your destination for literary treasures and book discoveries.",
+    "explore": "Explore",
+    "customerService": "Customer Service",
+    "aboutUs": "About Us",
+    "copyright": "© 2023 Literary Haven. All rights reserved.",
+    "links": {
+      "categories": "Categories",
+      "newReleases": "New Releases",
+      "bestsellers": "Bestsellers",
+      "specialOffers": "Special Offers",
+      "giftCards": "Gift Cards",
+      "helpCenter": "Help Center",
+      "orderStatus": "Order Status",
+      "shipping": "Shipping",
+      "returns": "Returns",
+      "contactUs": "Contact Us",
+      "ourStory": "Our Story",
+      "storeLocations": "Store Locations",
+      "careers": "Careers",
+      "affiliateProgram": "Affiliate Program",
+      "blog": "Blog",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "accessibility": "Accessibility"
+    }
+  },
+  "book": {
+    "new": "New",
+    "bestseller": "Bestseller",
+    "popular": "Popular",
+    "trending": "Trending",
+    "addToCart": "Add to Cart",
+    "author": "Author",
+    "category": "Category",
+    "published": "Published",
+    "isbn": "ISBN",
+    "pages": "Pages",
+    "description": "Description",
+    "rating": "Rating",
+    "reviews": "Reviews",
+    "quantity": "Quantity"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "checkout": "Proceed to Checkout",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove",
+    "emptyMessage": "Your cart is empty. Add some books to get started!"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contact": "Contact Information",
+    "shipping": "Shipping Address",
+    "payment": "Payment Method",
+    "review": "Review Order",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "city": "City",
+    "state": "State/Province",
+    "zip": "Zip/Postal Code",
+    "country": "Country",
+    "cardName": "Name on Card",
+    "cardNumber": "Card Number",
+    "expiration": "Expiration Date",
+    "cvv": "CVV",
+    "orderSummary": "Order Summary",
+    "items": "Items",
+    "shipping": "Shipping",
+    "tax": "Tax",
+    "total": "Total",
+    "placeOrder": "Place Order",
+    "backToCart": "Back to Cart",
+    "orderComplete": "Order Complete!",
+    "orderNumber": "Order Number",
+    "thankYou": "Thank you for your order!",
+    "confirmation": "A confirmation email has been sent to",
+    "continue": "Continue Shopping"
+  },
+  "language": {
+    "en": "EN",
+    "ar": "عربي"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "usernamePlaceholder": "Enter your username",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "loginTitle": "Sign in to your account",
+    "registerTitle": "Create a new account",
+    "loginDescription": "Sign in to your account to manage your orders and personalize your shopping experience.",
+    "registerDescription": "Create a new account to enjoy exclusive benefits and keep track of your orders.",
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create an Account",
+    "loggingIn": "Logging in...",
+    "registering": "Creating account...",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "forgotPassword": "Forgot Password?",
+    "loginSuccess": "Login Successful",
+    "registerSuccess": "Registration Successful",
+    "accountCreated": "Your account has been created successfully.",
+    "loginError": "Login Failed",
+    "registerError": "Registration Failed",
+    "welcomeTitle": "Join Our Literary Community",
+    "welcomeSubtitle": "Create an account to enjoy personalized recommendations and exclusive offers.",
+    "welcomeMessage": "Welcome to Kinazi Arabic Books",
+    "welcomeDescription": "Sign in or create an account to unlock a personalized reading experience with access to exclusive book recommendations, order tracking, and more.",
+    "discoverNew": "Discover new releases",
+    "discoverNewDesc": "Be the first to know about new books and upcoming releases",
+    "personalRecommendations": "Personalized recommendations",
+    "personalRecommendationsDesc": "Get book suggestions tailored to your reading preferences",
+    "trackOrders": "Track your orders",
+    "trackOrdersDesc": "Easily manage and track your book orders from anywhere",
+    "benefit2Title": "Exclusive Offers",
+    "benefit2Description": "Access to member-only discounts and special promotions.",
+    "benefit3Title": "Order Tracking",
+    "benefit3Description": "Easily track your orders and view your purchase history."
+  },
+  "catalog": {
+    "title": "Book Catalog",
+    "filter": "Filter",
+    "sort": "Sort",
+    "search": "Search books...",
+    "price": "Price",
+    "category": "Category",
+    "author": "Author",
+    "rating": "Rating",
+    "clear": "Clear Filters",
+    "apply": "Apply Filters",
+    "results": "Showing {{count}} results",
+    "noResults": "No books found matching your criteria",
+    "noResultsFound": "No results found",
+    "tryDifferentSearch": "Try different search terms or clear filters",
+    "clearSearch": "Clear search",
+    "sortOptions": {
+      "relevance": "Relevance",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "newest": "Newest First",
+      "rating": "Highest Rated"
+    }
+  },
+  "bestsellers": {
+    "description": "Our bestselling books have captured the hearts and minds of readers worldwide.",
+    "sortByTitle": "Sort by Title",
+    "badge": "Bestseller",
+    "topSeller": "Top Picks",
+    "whyBestsellers": "Why Our Bestsellers Stand Out",
+    "highestRated": "Highest Rated",
+    "highestRatedDesc": "Our bestsellers consistently receive top ratings and glowing reviews from readers",
+    "popularChoice": "Reader's Choice",
+    "popularChoiceDesc": "These books have become favorites among our community of book lovers",
+    "criticallyAcclaimed": "Critically Acclaimed",
+    "criticallyAcclaimedDesc": "Recognized for their excellence by critics and literary awards"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "getInTouch": "Get In Touch",
+    "description": "Have questions, feedback, or need assistance? We're here to help! Reach out to our friendly team through any of the methods below.",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Business Hours",
+    "weekdays": "Monday - Friday",
+    "weekends": "Saturday - Sunday",
+    "followUs": "Follow Us",
+    "sendMessage": "Send Us a Message",
+    "name": "Your Name",
+    "subject": "Subject",
+    "message": "Your Message",
+    "submit": "Send Message",
+    "success": "Message Sent!",
+    "successMessage": "Thank you for your message. We'll get back to you soon.",
+    "findUs": "Find Us",
+    "mapPlaceholder": "Google Map would be displayed here in a production environment"
+  }
+}
